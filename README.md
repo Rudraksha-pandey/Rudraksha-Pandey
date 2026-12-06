@@ -55,8 +55,8 @@ A personal portfolio website showcasing my technical skills, projects, education
 
 ## 🤝 Connect With Me
 
-- 💼 LinkedIn: [Connect with me](YOUR_LINKEDIN_URL)
-- 📧 Email: YOUR_EMAIL
+- 💼 LinkedIn: [Connect with me](www.linkedin.com/in/rudraksha-pandey-630364422)
+- 📧 Email: rudrakshapandey1128@gmail.com
 - 🌐 Portfolio: [Visit My Website](YOUR_PORTFOLIO_LINK)
 
 ---
